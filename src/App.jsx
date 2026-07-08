@@ -460,6 +460,18 @@ function Experience() {
                     <li key={i}>{p}</li>
                   ))}
                 </ul>
+                {e.certificate && (
+                  <div className="pj-links">
+                    <a
+                      href={e.certificate}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="pj-link"
+                    >
+                      <Icon name="external" /> View Certificate
+                    </a>
+                  </div>
+                )}
               </div>
             </Reveal>
           ))}
@@ -518,11 +530,7 @@ function ProjectCard({ p, index = 0 }) {
               <Icon name="github" /> Code
             </a>
           )}
-          {p.live && (
-            <a href={p.live} target="_blank" rel="noreferrer" className="pj-link primary">
-              <Icon name="external" /> Live demo
-            </a>
-          )}
+          
         </div>
       </div>
     </motion.div>
@@ -592,12 +600,16 @@ function Certifications() {
             <Reveal key={c.name} delay={(idx % 4) * 0.06}>
               <a
                 className="cert-card"
-                href={certFolder}
+                href={c.image || certFolder}
                 target="_blank"
                 rel="noreferrer"
-                title="View certificates on Google Drive"
+                title={c.image ? `View ${c.name} certificate` : 'View certificates on Google Drive'}
               >
-                <span className="cert-ic">{c.icon}</span>
+                {c.image ? (
+                  <img className="cert-ic cert-ic-img" src={c.image} alt={c.name} />
+                ) : (
+                  <span className="cert-ic">{c.icon}</span>
+                )}
                 <div className="cert-meta">
                   <div className="cert-name">{c.name}</div>
                   <div className="cert-issuer">{c.issuer}</div>

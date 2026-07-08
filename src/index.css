@@ -969,6 +969,10 @@ section {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid var(--border);
 }
+.cert-ic-img {
+  object-fit: cover;
+  padding: 0;
+}
 .cert-meta { flex: 1; min-width: 0; }
 .cert-name {
   font-weight: 700;

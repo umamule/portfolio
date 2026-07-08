@@ -80,6 +80,7 @@ export const experience = [
     company: 'Devanta Tech',
     period: 'Feb 2026 – Present',
     mode: 'On-site',
+    certificate: '/DevantaCertification.jpg',
     points: [
       'Build and maintain scalable full-stack web applications using PostgreSQL, Express.js, React.js, and Node.js.',
       'Design and implement RESTful APIs with secure authentication, converting business requirements into reliable backend logic.',
@@ -91,6 +92,7 @@ export const experience = [
     company: 'Farmeseasy',
     period: 'May 2025 – Feb 2026',
     mode: 'Hybrid',
+    certificate: '/FarmeasyCertification.jpg',
     points: [
       'Engineered and optimized RESTful APIs and database queries in Node.js, Express.js, and PostgreSQL, measurably improving platform response times.',
       'Delivered features across Agile sprints, handling debugging, peer code reviews, and Git-based deployments.',
@@ -215,6 +217,12 @@ export const certFolder =
 
 // Curated certificates (full collection lives in the Drive folder above)
 export const certifications = [
+  {
+    name: 'MERN Stack Developer Internship',
+    issuer: 'Devanta Tech',
+    icon: '💼',
+    image: '/DevantaCertification.jpg',
+  },
   { name: 'AWS Academy Cloud Foundations', issuer: 'AWS Academy', icon: '☁️' },
   { name: 'AWS Academy: Introduction to Cloud', issuer: 'AWS Academy', icon: '☁️' },
   { name: 'Google Cloud Career Launchpad', issuer: 'Google Cloud', icon: '🌩️' },
